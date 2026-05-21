@@ -1,0 +1,74 @@
+[
+  {
+    "_id": "local_5cvw6432p",
+    "impactForce": 4.5,
+    "location": {
+      "latitude": 28.6139,
+      "longitude": 77.209
+    },
+    "severity": "high",
+    "status": "pending",
+    "timestamp": "2026-05-19T20:35:32.519Z",
+    "vehicleId": "V-777"
+  },
+  {
+    "_id": "local_1b33i6m3u",
+    "impactForce": 1.02,
+    "location": {
+      "latitude": 18.6195285,
+      "longitude": 73.7510878
+    },
+    "severity": "low",
+    "status": "pending",
+    "timestamp": "2026-05-19T21:03:41.476Z",
+    "vehicleId": "V-001"
+  },
+  {
+    "_id": "local_me2dsctz7",
+    "impactForce": 1.01,
+    "location": {
+      "latitude": 18.619682,
+      "longitude": 73.7510856
+    },
+    "severity": "low",
+    "status": "pending",
+    "timestamp": "2026-05-19T21:06:18.180Z",
+    "vehicleId": "V-001"
+  },
+  {
+    "_id": "local_xzbt1yfh4",
+    "impactForce": 1.01,
+    "location": {
+      "latitude": 18.6195217,
+      "longitude": 73.7510995
+    },
+    "severity": "low",
+    "status": "pending",
+    "timestamp": "2026-05-19T21:09:58.546Z",
+    "vehicleId": "V-001"
+  },
+  {
+    "_id": "local_zsvcn1pd6",
+    "impactForce": 3.5,
+    "location": {
+      "latitude": 18.5204,
+      "longitude": 73.8567
+    },
+    "severity": "medium",
+    "status": "resolved",
+    "timestamp": "2026-05-20T04:45:37.399Z",
+    "vehicleId": "V-001"
+  },
+  {
+    "_id": "local_esywsetwb",
+    "impactForce": 1.02,
+    "location": {
+      "latitude": 18.620149,
+      "longitude": 73.747256
+    },
+    "severity": "low",
+    "status": "pending",
+    "timestamp": "2026-05-20T04:56:34.725Z",
+    "vehicleId": "V-001"
+  }
+]
